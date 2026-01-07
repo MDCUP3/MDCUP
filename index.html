@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>MD CUP #3</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --bg:#0f0f0f;
+  --card:#1a1a1a;
+  --accent:#9b6cff;
+  --accent2:#caa9ff;
+  --text:#eaeaea;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+
+body{
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(10,10,10,.85);
+  backdrop-filter:blur(8px);
+  z-index:1000;
+}
+nav ul{
+  list-style:none;
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  padding:12px 0;
+}
+nav a{
+  color:var(--text);
+  text-decoration:none;
+  font-weight:bold;
+  transition:.3s;
+}
+nav a:hover{color:var(--accent);}
+
+/* HERO */
+.hero{
+  height:400px;
+  background:url("mdcup3.jpg") center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.65);
+}
+.hero-content{
+  position:relative;
+  text-align:center;
+  animation:fadeDown 1s ease;
+}
+.hero h1{font-size:48px;}
+.hero p{opacity:.8;margin-top:8px;}
+
+.twitch-btn{
+  display:inline-block;
+  margin-top:18px;
+  padding:14px 30px;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  color:#fff;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:.3s;
+}
+.twitch-btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(155,108,255,.4);
+}
+
+/* CONTAINER */
+.container{
+  max-width:1100px;
+  margin:80px auto;
+  padding:20px;
+}
+
+/* SECTIONS */
+.section{
+  background:var(--card);
+  border-radius:14px;
+  padding:25px;
+  margin-bottom:30px;
+  animation:fadeUp .8s ease;
+}
+.section h2{color:var(--accent);}
+.section h3{color:var(--accent2);margin-top:20px;}
+.section h4{margin-top:15px;}
+
+ul{padding-left:20px;margin-top:10px;}
+li{margin-bottom:8px;}
+
+/* MAPS */
+.orgs{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+.org-card{
+  flex:1;
+  min-width:250px;
+  background:#141414;
+  border-radius:12px;
+  padding:18px;
+  text-align:center;
+  transition:.3s;
+}
+.org-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 12px 30px rgba(0,0,0,.6);
+}
+.org-card img{
+  width:100%;
+  border-radius:10px;
+  margin-top:12px;
+}
+
+/* CONTACT */
+.contact-card{
+  background:#141414;
+  border-radius:12px;
+  padding:18px;
+  text-align:center;
+  margin-bottom:12px;
+  transition:.3s;
+}
+.contact-card:hover{
+  background:#181818;
+}
+.contact-link{
+  font-size:22px;
+  font-weight:bold;
+  color:var(--accent);
+  text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#0a0a0a;
+  opacity:.7;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(25px);}
+  to{opacity:1;transform:none;}
+}
+@keyframes fadeDown{
+  from{opacity:0;transform:translateY(-25px);}
+  to{opacity:1;transform:none;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#about">О турнире</a></li>
+<li><a href="#rules">Правила</a></li>
+<li><a href="#maps">Карты</a></li>
+<li><a href="#contact">Контакты</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>MD CUP #3</h1>
+    <p>Информация • Правила • Регламент</p>
+    <a href="https://www.twitch.tv/m1sfit_tv" target="_blank" class="twitch-btn">
+      Смотреть турнир на Twitch
+    </a>
+  </div>
+</div>
+
+<div class="container">
+
+<div class="section" id="about">
+  <h2>О турнире</h2>
+  <p><b>Начало:</b> 17.01 в 15:00<br>
+     <b>Финал:</b> 18.01 в 15:00</p>
+</div>
+
+<div class="section" id="rules">
+  <h2>Регламент турнира MD CUP #3</h2>
+
+  <h3>Состав команды</h3>
+  <ul>
+    <li>10 игроков + 3 запасных</li>
+    <li>Единый дресс-код</li>
+    <li>Запись игры (хранить 5 дней)</li>
+  </ul>
+
+  <h3>🚫 Запрещено</h3>
+  <ul>
+    <li>ПО и баги</li>
+    <li>Оскорбления</li>
+    <li>Крыши</li>
+  </ul>
+</div>
+
+<div class="section" id="maps">
+  <h2>Игровые зоны</h2>
+
+  <div class="orgs">
+    <div class="org-card">
+      <h3>Свалка</h3>
+      <img src="photo_2026-01-07_23-51-48.jpg">
+    </div>
+
+    <div class="org-card">
+      <h3>Военная часть</h3>
+      <img src="photo_2026-01-07_23-51-14.jpg">
+    </div>
+
+    <div class="org-card">
+      <h3>Аэродром</h3>
+      <img src="photo_2026-01-07_23-51-24.jpg">
+    </div>
+
+    <div class="org-card">
+      <h3>Центр</h3>
+      <img src="photo_2026-01-07_23-51-24.jpg">
+    </div>
+
+    <div class="org-card">
+      <h3>Район Школы</h3>
+      <img src="photo_2026-01-07_23-51-24.jpg">
+    </div>
+  </div>
+</div>
+
+<div class="section" id="contact">
+  <h2>Контакты</h2>
+  <div class="contact-card">
+    <a href="https://t.me/vitaliym1sfit" class="contact-link">@vitaliym1sfit</a>
+  </div>
+  <div class="contact-card">
+    <a href="https://t.me/hkiiforgs" class="contact-link">@hkiiforgs</a>
+  </div>
+</div>
+
+</div>
+
+<footer>© MD CUP #3</footer>
+
+</body>
+</html>
